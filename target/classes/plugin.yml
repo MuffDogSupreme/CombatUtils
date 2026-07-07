@@ -1,0 +1,43 @@
+name: CombatUtils
+version: '1.0.2'
+main: com.combatutils.CombatUtils
+api-version: '1.21'
+author: MuffDogSupreme
+description: Combat utilities - anti-gank attacker limiting, combat tagging, environment-aware PvP checks, and item/weapon restrictions.
+folia-supported: false
+softdepend: [WorldGuard, Citizens]
+
+commands:
+  combatutils:
+    description: Manage the CombatUtils plugin.
+    usage: /combatutils <reload|status|simulate|bounty|top>
+    aliases: [cu, combat]
+
+permissions:
+  combatutils.admin:
+    description: Allows use of CombatUtils admin commands.
+    default: op
+  combatutils.notify:
+    description: Receive CombatUtils staff alerts (combat-log events, repeated blocked-hit spam).
+    default: op
+  combatutils.bypass.limit:
+    description: Attacks made by a player with this permission are never blocked by the max-attackers limit.
+    default: false
+  combatutils.exempt:
+    description: A player with this permission is never protected by the max-attackers limit (can be ganked freely).
+    default: false
+  combatutils.bypass.checks:
+    description: Bypasses all environment checks (creative/spectator, WorldGuard PVP flag, Citizens NPCs) - combat is always processed.
+    default: false
+  combatutils.bypass.items:
+    description: Bypasses item cooldowns, blocked-in-combat items, per-fight item limits, and weapon wind-up delays.
+    default: false
+  combatutils.bypass.commands:
+    description: Bypasses the escape-prevention command blocking while combat-tagged.
+    default: false
+  combatutils.bounty:
+    description: Allows placing and listing bounties on other players.
+    default: true
+  combatutils.stats:
+    description: Allows viewing the combat stats leaderboard.
+    default: true
