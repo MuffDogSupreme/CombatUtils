@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# Compiled Java classes
+*.class
+
+# IDE and AI Tool configs
+.idea/
+*.iml
+.vscode/
+.claude/
+
+# Ignore all markdown files except the main README
+*.md
+!README.md
